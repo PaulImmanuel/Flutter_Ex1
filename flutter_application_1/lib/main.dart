@@ -16,7 +16,6 @@ class EducationalVideoApp extends StatelessWidget {
           title: Text('Educational Video App', style: TextStyle(color: Colors.white)),
           backgroundColor: Colors.deepPurple,
           
-          // Add this line to center the title
           centerTitle: true, 
           
         ),
